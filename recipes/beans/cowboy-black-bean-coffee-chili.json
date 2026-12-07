@@ -1,0 +1,87 @@
+{
+ "title": "Cowboy Black Bean Coffee Chili",
+ "collection": "beans",
+ "section": "Single Pot",
+ "sort": 36,
+ "source": {
+  "text": "Nancy from Las Vegas, NV (Door County Coffee recipe contest, 2015)",
+  "url": "https://doorcountycoffee.com/cowboy-black-bean-coffee-chili/"
+ },
+ "makes": "6 to 8 servings",
+ "added": "2026-12-07",
+ "beans": "black",
+ "tags": {
+  "cuisine": ["Southwestern"],
+  "course": ["Soup & Stew"],
+  "protein": ["Beans & Lentils", "Beef", "Pork"],
+  "season": ["Fall", "Winter"]
+ },
+ "prep_min": null,
+ "cook_min": null,
+ "steps": [
+  {
+   "action": "Soak overnight, at least 12 hr, then drain and rinse:",
+   "items": [
+    "1 cup dried black beans (about 7 oz)"
+   ]
+  },
+  {
+   "action": "Sauté on high until semi-crisp:",
+   "items": [
+    "8 slices hickory-smoked bacon, chopped"
+   ]
+  },
+  {
+   "action": "Add and brown until the meat is cooked through, 5 to 6 min, then spoon off excess fat:",
+   "items": [
+    "1½ lb ground beef",
+    "1 onion, chopped",
+    "4 garlic cloves, minced"
+   ]
+  },
+  {
+   "action": "Deglaze, scraping up the browned bits:",
+   "items": [
+    "1¾ cups beef broth (14.5 oz)",
+    "1 cup strong brewed coffee, dark roast",
+    "1 cup water"
+   ]
+  },
+  {
+   "action": "Add without stirring, tomatoes and salsa on top, then pressure cook 25 min and release naturally:",
+   "items": [
+    "Soaked beans",
+    "1 can (4 oz) diced green chiles",
+    "1 tsp ground cumin",
+    "3 tsp chipotle chile powder",
+    "1 tsp salt",
+    "2 cups diced tomatoes, with juice",
+    "1 jar (16 oz) chunky salsa"
+   ]
+  },
+  {
+   "action": "Stir in and simmer on Sauté until the potatoes are tender and the chili thickens, about 10 min:",
+   "items": [
+    "2 cups frozen diced hash brown potatoes, thawed",
+    "1 Tbsp cilantro, minced"
+   ]
+  },
+  {
+   "action": "Serve topped with:",
+   "items": [
+    "2 cups shredded smoked chipotle cheese (or smoked cheddar)"
+   ]
+  }
+ ],
+ "notes": [
+  {"d": "2026-12-07", "kind": "Upload", "text": "Adapt this recipe to be built from real beans, not canned, and to eliminate name brands."}
+ ],
+ "edits": [
+  "Beans: 2 cans (15 oz) black beans, rinsed and drained, replaced with 1 cup dried black beans, soaked and pressure cooked in the chili. 1 cup dry yields about 3 cups cooked, roughly two cans.",
+  "Brands: \"Door County coffee\" (the page features its Black and Tan blend) replaced with generic strong brewed dark-roast coffee. No other brand names in the source.",
+  "Method: converted from a stovetop skillet with a 1 to 2 hr simmer to a single-pot Instant Pot method. Added 1 cup water because dried beans absorb liquid that drained canned beans do not. Tomatoes and salsa go on top unstirred to avoid a burn warning.",
+  "Pressure time (25 min, natural release) is an assumption: soaked black beans alone need about 10 to 15 min, and the acidic tomatoes and salsa slow softening. If the beans are still firm, pressure cook 5 to 10 min more.",
+  "Hash browns and cilantro moved to after pressure cooking so the potatoes keep their shape and the cilantro stays fresh. The source adds them earlier.",
+  "Source amount \"2 cups diced tomatoes\" kept as written (about one 14.5 oz can). Smoked cheddar added as an alternative for the chipotle cheese."
+ ]
+}
