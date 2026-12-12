@@ -1,0 +1,145 @@
+{
+ "title": "Japanese Curry Brick",
+ "collection": "house",
+ "section": "Salsas & Condiments",
+ "sort": 21,
+ "source": {
+  "text": "Sonoko Sakai, adapted by Tejal Rao, NYT Cooking"
+ },
+ "makes": "3 bricks (27 small cubes)",
+ "added": "2026-12-12",
+ "origin": "NYT Cooking page saved as PDF",
+ "tags": {
+  "cuisine": [
+   "Japanese"
+  ],
+  "course": [
+   "Condiment"
+  ],
+  "protein": [
+   "Vegetarian"
+  ],
+  "season": [
+   "Any"
+  ]
+ },
+ "prep_min": null,
+ "cook_min": null,
+ "steps": [
+  {
+   "action": "Toast in a large dry skillet over medium, stirring, until fragrant, about 2 min; don't burn. Transfer to a spice grinder:",
+   "items": [
+    "1 cinnamon stick, 2 in, pounded into small pieces",
+    "1 dried bay leaf",
+    "1 Tbsp brown mustard seeds",
+    "1 Tbsp coriander seeds",
+    "1 Tbsp fennel seeds",
+    "1 Tbsp cumin seeds",
+    "1 tsp fenugreek seeds",
+    "½ tsp whole cloves",
+    "2 cardamom pods"
+   ]
+  },
+  {
+   "action": "Add to the grinder and grind on high 30 sec, shaking a few times so the cinnamon is pulverized (grind in batches if needed). Transfer to a small bowl:",
+   "items": [
+    "1 dried shiitake mushroom, broken into pieces",
+    "1 strip dried kombu, 1 in, cut into bite-size pieces",
+    "1½ tsp whole black peppercorns"
+   ]
+  },
+  {
+   "action": "Stir into the ground spices:",
+   "items": [
+    "1 orange, zested",
+    "1 Tbsp ground turmeric",
+    "1 Tbsp ground ginger",
+    "1 Tbsp sea salt",
+    "1 tsp sweet paprika",
+    {
+     "text": "1 tsp cayenne pepper, or more to taste",
+     "sub": [
+      "More chile for a hotter curry; more kombu for more sweetness"
+     ]
+    }
+   ]
+  },
+  {
+   "action": "Melt in a large saucepan over medium-high; when nearly melted, lower to medium-low:",
+   "items": [
+    "1½ cups unsalted butter (340 g), 3 sticks"
+   ]
+  },
+  {
+   "action": "Whisk in gradually and cook, stirring constantly, until light brown, 15 to 20 min; don't burn:",
+   "items": [
+    "2¼ cups all-purpose flour"
+   ]
+  },
+  {
+   "action": "Turn off the heat and stir in until well combined:",
+   "items": [
+    "All spice mix"
+   ]
+  },
+  {
+   "text": "Divide among 3 mini aluminum loaf pans, about ¾ cup each, or spread in a parchment-lined quarter sheet tray. Cool a few minutes, then refrigerate until firm."
+  },
+  {
+   "text": "Unmold and cut each brick into 9 cubes (27 total from a sheet tray). Wrap tightly in plastic. Keeps about 1 month refrigerated or 3 months frozen."
+  },
+  {
+   "action": "To make curry, sauté in a large pot over medium-high, stirring occasionally, until the chicken is no longer pink, about 10 min:",
+   "items": [
+    "4 Tbsp light sesame oil",
+    "1 white onion, chopped",
+    "1 carrot, chopped",
+    "1 potato, peeled and quartered",
+    "2 garlic cloves, minced",
+    "About 1½ lb boneless chicken thighs, bite-size pieces"
+   ]
+  },
+  {
+   "action": "Add and simmer about 15 min:",
+   "items": [
+    "4 cups chicken stock"
+   ]
+  },
+  {
+   "action": "Add and simmer gently until thickened, about 10 min:",
+   "items": [
+    "3 small curry brick cubes"
+   ]
+  },
+  {
+   "action": "Season to taste with:",
+   "items": [
+    "Miso",
+    "Soy sauce",
+    "Sake",
+    "Fresh ginger, minced"
+   ]
+  },
+  {
+   "action": "Serve with:",
+   "items": [
+    "Hot rice"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "d": "2026-12-12",
+   "kind": "Upload",
+   "text": "Add this to site"
+  }
+ ],
+ "edits": [
+  "The curry steps come from the source's Tips section; the source gives no serving count for the curry",
+  "Source gives the flour by volume only (no weight)",
+  "Spice-adjustment sub-note paraphrases the source headnote",
+  "The uploaded PDF had no reader comments, so no community tweaks were added",
+  "No source link: the PDF did not include the page URL"
+ ],
+ "hidden": false
+}
