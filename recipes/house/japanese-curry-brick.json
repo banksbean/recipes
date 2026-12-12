@@ -89,42 +89,7 @@
    "text": "Unmold and cut each brick into 9 cubes (27 total from a sheet tray). Wrap tightly in plastic. Keeps about 1 month refrigerated or 3 months frozen."
   },
   {
-   "action": "To make curry, sauté in a large pot over medium-high, stirring occasionally, until the chicken is no longer pink, about 10 min:",
-   "items": [
-    "4 Tbsp light sesame oil",
-    "1 white onion, chopped",
-    "1 carrot, chopped",
-    "1 potato, peeled and quartered",
-    "2 garlic cloves, minced",
-    "About 1½ lb boneless chicken thighs, bite-size pieces"
-   ]
-  },
-  {
-   "action": "Add and simmer about 15 min:",
-   "items": [
-    "4 cups chicken stock"
-   ]
-  },
-  {
-   "action": "Add and simmer gently until thickened, about 10 min:",
-   "items": [
-    "3 small curry brick cubes"
-   ]
-  },
-  {
-   "action": "Season to taste with:",
-   "items": [
-    "Miso",
-    "Soy sauce",
-    "Sake",
-    "Fresh ginger, minced"
-   ]
-  },
-  {
-   "action": "Serve with:",
-   "items": [
-    "Hot rice"
-   ]
+   "text": "To use: sauté meat and vegetables, add stock and simmer about 15 min, then stir in 3 cubes per 4 cups stock and simmer gently until thickened, about 10 min. Season to taste with miso, soy sauce, sake or minced fresh ginger. Serve over hot rice."
   }
  ],
  "notes": [
@@ -132,10 +97,15 @@
    "d": "2026-12-12",
    "kind": "Upload",
    "text": "Add this to site"
+  },
+  {
+   "d": "2026-12-12",
+   "kind": "Review",
+   "text": "Remove the chicken curry recipe, only have the curry brick on that card. Include note on how to use it in dishes"
   }
  ],
  "edits": [
-  "The curry steps come from the source's Tips section; the source gives no serving count for the curry",
+  "The usage step condenses the source's Tips section (a chicken curry); the full curry method was removed at Ryan's request",
   "Source gives the flour by volume only (no weight)",
   "Spice-adjustment sub-note paraphrases the source headnote",
   "The uploaded PDF had no reader comments, so no community tweaks were added",
